@@ -1,0 +1,9 @@
+{
+    "go.testFlags": ["-v"],
+    "go.coverOnSave": false,
+    "go.testOnSave": false,
+    "go.lintOnSave": "package",
+    "go.formatTool": "goimports",
+    "go.useLanguageServer": true,
+    "editor.formatOnSave": true
+}
