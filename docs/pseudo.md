@@ -2,16 +2,6 @@
 
 本文件包含專案中所有題目的解題思路、演算法分析和虛擬碼（Pseudo Code）。
 
-## 目錄
-
-- [LeetCode 題目](#leetcode-題目)
-  - [0001 - Two Sum](#0001---two-sum)
-  - [0002 - Add Two Numbers](#0002---add-two-numbers)
-- [Custom 自訂題目](#custom-自訂題目)
-  - [001 - Bubble Sort](#001---bubble-sort)
-
----
-
 ## LeetCode 題目
 
 ### 0001 - Two Sum
@@ -116,29 +106,6 @@ function twoSum(nums, target):
 - 只需要一次遍歷
 - Hash Map 的查找是 O(1)
 - 總時間是 O(n)，比暴力法快很多
-
-#### Go 實作重點
-
-```go
-func TwoSum(nums []int, target int) []int {
-    numMap := make(map[int]int)  // 數字 -> 索引
-
-    for i, num := range nums {
-        complement := target - num
-
-        // Comma-Ok 慣用法檢查
-        if j, found := numMap[complement]; found {
-            return []int{j, i}
-        }
-
-        numMap[num] = i
-    }
-
-    return []int{}
-}
-```
-
----
 
 ### 0002 - Add Two Numbers
 

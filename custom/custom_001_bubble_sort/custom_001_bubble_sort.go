@@ -1,4 +1,4 @@
-package bubblesort
+package custom_001_bubble_sort
 
 // Problem: Bubble Sort (泡泡排序)
 // Category: Custom
@@ -22,9 +22,12 @@ package bubblesort
 
 // BubbleSort 使用泡泡排序演算法對整數切片進行升序排序
 // 參數：
-//   nums - 待排序的整數切片
+//
+//	nums - 待排序的整數切片
+//
 // 回傳：
-//   排序後的整數切片
+//
+//	排序後的整數切片
 func BubbleSort(nums []int) []int {
 	n := len(nums)
 
@@ -54,9 +57,12 @@ func BubbleSort(nums []int) []int {
 
 // BubbleSortDescending 使用泡泡排序演算法對整數切片進行降序排序
 // 參數：
-//   nums - 待排序的整數切片
+//
+//	nums - 待排序的整數切片
+//
 // 回傳：
-//   排序後的整數切片（降序）
+//
+//	排序後的整數切片（降序）
 func BubbleSortDescending(nums []int) []int {
 	n := len(nums)
 

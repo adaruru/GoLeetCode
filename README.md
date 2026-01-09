@@ -193,6 +193,14 @@ go test -bench=. -benchmem
   - 效能測試最佳實踐
   - 常見陷阱與避免方法
 
+- **[指標與結構體](docs/go-pointers-structs.md)**
+  - `&ListNode{}` 完整解析
+  - 指標基礎：`*` 和 `&` 符號
+  - 結構體的定義與使用
+  - Dummy Node 模式
+  - nil 指標處理
+  - 記憶體管理基礎
+
 - **[解題思路與虛擬碼](docs/pseudo.md)**
   - 所有題目的詳細解題思路
   - 演算法分析與時間/空間複雜度
